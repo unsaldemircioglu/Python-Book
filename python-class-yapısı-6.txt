@@ -1,0 +1,36 @@
+#---------------------------------------------------
+class Musician():
+    def __init__(self,name,age):
+        self.name = name
+        self.age = age
+
+my_musician = Musician("Unsal", 20)
+print(my_musician.name)
+print(my_musician.age)
+#---------------------------------------------------
+class Musician():
+    def __init__(self,name,age):
+        self.name_arttibute = name
+        self.age_arttibute = age
+
+my_musician = Musician("Unsal", 20)
+print(my_musician.age_arttibute)
+#---------------------------------------------------
+class Musician():
+    def __init__(self,name,age):
+        self.name_atribute = name
+        self.age_attributes = age
+
+my_musician = Musician("Unsal", 19)
+print(my_musician.name_atribute)
+print(my_musician.age_attributes)
+#---------------------------------------------------
+class Musician():
+    job = "musician"
+    def __init__(self,name,age,insturmal):
+        self.name = name
+        self.age = age
+        self.insturmal = insturmal
+
+my_musican = Musician("Unsal", 50, "Guitar")
+print(my_musican.name)

@@ -1,0 +1,30 @@
+my_string = "hello world"
+print(my_string)
+#----------------------------
+my_string = "hello world"
+print(my_string[0])
+#----------------------------
+my_string = "hello world"
+print(my_string[3])
+#----------------------------
+my_string = "hello world"
+print(my_string[-3])
+#----------------------------
+my_string2 = "1234567890"
+print(my_string2[0])
+#----------------------------
+my_sting_2 = "Hello World"
+print(my_sting_2[4:])
+#----------------------------
+my_sting_2 = "Hello World"
+print(my_sting_2[:2])
+#----------------------------
+my_sting_2 = "Hello World"
+print(my_sting_2[2:4])
+#----------------------------
+my_sting_2 = "Hello World"
+print(my_sting_2[::2])
+#----------------------------
+my_sting_2 = "Hello World"
+print(my_sting_2[::-1])
+#----------------------------

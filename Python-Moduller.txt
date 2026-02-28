@@ -1,0 +1,26 @@
+
+#--------------------------------------------------
+import numpy 
+grades = numpy.random.normal(80,30,1000)
+print(numpy.mean(grades))
+#--------------------------------------------------
+import numpy as np
+grades = np.random.normal(80,30,1000)
+print(np.mean(grades))
+#--------------------------------------------------
+import numpy as np
+import matplotlib.pyplot as plt
+
+# 1000 öğrencinin notlarını normal dağılımdan üretelim
+grades = np.random.normal(80, 30, 1000)
+
+# Ortalamayı yazdır
+print("Ortalama:", np.mean(grades))
+
+# Histogramı çiz
+plt.hist(grades, bins=50, color="skyblue", edgecolor="black")
+plt.title("Notların Histogramı")
+plt.xlabel("Not")
+plt.ylabel("Frekans")
+plt.show()
+#--------------------------------------------------

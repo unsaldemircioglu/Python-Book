@@ -1,0 +1,32 @@
+#----------------------------
+my_name = "unsal"
+print(my_name.capitalize())
+#----------------------------
+my_name = "unsal"
+print(my_name.split())
+#----------------------------
+my_name = "unsal"
+print(my_name.upper())
+#----------------------------
+print(10 * "\t Unsal")
+out: Unsal	 Unsal	 Unsal	 Unsal	 Unsal	 Unsal	 Unsal	 Unsal	 Unsal	 Unsal
+#---------------------------
+my_name = "Unsal"
+my_surname = "Demircioglu"
+my_full_name = my_name + " " + my_surname
+print(my_full_name)
+#---------------------------
+my_string = "Unsal"
+print(my_string[0])
+#---------------------------
+my_list = ["3","4","5"]
+my_list.append("7")
+print(my_list.pop())
+#---------------------------
+new_list = [1,4,"a"]
+new_list = [1,4,"a",[3,"c"]]
+
+print(new_list)
+#---------------------------
+
+nested_list = new_list[3]

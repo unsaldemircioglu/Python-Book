@@ -1,0 +1,19 @@
+#---------------------------
+
+myList = [1,2,3,4,5]
+
+for number in myList:
+    print(number)
+
+#---------------------------
+myList = [1,2,3,4,5]
+
+for num in myList:
+    if num % 2 == 0:
+        print(num)
+
+#---------------------------
+my_string = "Unsal"
+for letter in my_string:
+    print(letter)
+#---------------------------

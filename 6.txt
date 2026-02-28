@@ -1,0 +1,40 @@
+#---------------------------
+def hello_programming(name):
+    print("hello")
+    print(name)
+
+hello_programming("Unsal")
+#---------------------------
+def divide(number):
+    return number / 2
+
+print(divide(10))
+#---------------------------
+my_list = [1,2,3,4,5,6]
+for num in my_list:
+    print(num)
+#---------------------------
+def divide(number):
+    return number / 2
+
+my_list = [1,2,3,4,5,6]
+
+for num in my_list:
+    print(divide(num))
+#---------------------------
+def control_string(string):
+    return "Metalica" in string
+
+my_Artist_list = ["Metalica","Mandonna","Queen","Megadetir"]
+print(list(map(control_string, my_Artist_list)))
+#---------------------------
+#Lambda Fonkisyonlar
+def multiply(number):
+    return number * 3
+print(multiply(2))
+#---------------------------
+#Lambda Fonkisyonlar
+def multiply(number): return number *3
+
+print(multiply(5))
+#---------------------------

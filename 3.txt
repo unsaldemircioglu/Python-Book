@@ -1,0 +1,31 @@
+#---------------------------
+my_fitness_dictory = {
+     "key":100,
+     "value":200
+    }
+print(my_fitness_dictory)
+#---------------------------
+my_list = {"run","swim"}
+print(my_list)
+#---------------------------
+directory = {"key1":1,"key2":2,"key3":"apple"}
+print(directory)
+#---------------------------
+sozluk = {"ad": "Ünsal", "yas": 30}
+sozluk["yas"] = 31  # güncelleme
+sozluk["şehir"] = "Lefkoşa"  # yeni ekleme
+print(sozluk)
+#---------------------------
+my_list = [1,2,3,1]
+my_set = set(my_list)
+print(my_set)
+#---------------------------
+x=4
+y=4
+if x > y:
+    print("x daha büyüktür")
+elif x == y:
+    print("x ile y eşittir")
+else:
+    print("y daha büyüktür")
+#---------------------------
